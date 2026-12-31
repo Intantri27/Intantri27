@@ -1,16 +1,22 @@
-## Hi there 👋
+<h1 align="center">Halo, saya Intan 👋</h1>
+<p align="center"><b>Front-End · Flutter · UI/UX Design</b></p>
 
-<!--
-**Intantri27/Intantri27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## ✨ Tentang Saya
+Mahasiswa D4 Teknik Informatika di Universitas Harkat Negeri. Saya suka merancang tampilan yang mudah dipakai, lalu mewujudkannya jadi aplikasi.
 
-Here are some ideas to get you started:
+- 🎓 Awardee Beasiswa Untuk Negeri 2026
+- 🌱 Sedang belajar membangun aplikasi web terintegrasi AI
+- 🎯 Terbuka untuk kesempatan magang Front-End, Mobile, atau UI/UX
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+
+## Terus Belajar!
