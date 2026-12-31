@@ -31,4 +31,4 @@ Mahasiswa D4 Teknik Informatika di Universitas Harkat Negeri. Saya suka merancan
 - Pengurus Divisi Programming (Web Development) di study club
 
 ## 📫 Hubungi Saya
-[Instagram](inthria__) · [Email](mailto:intantri2006@gmail.com)
+[Instagram]([inthria__](https://www.instagram.com/inthria__?dmpr=MTYyZDNxZTVxcmky)) · [Email](mailto:intantri2006@gmail.com)
