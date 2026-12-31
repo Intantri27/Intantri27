@@ -19,4 +19,16 @@ Mahasiswa D4 Teknik Informatika di Universitas Harkat Negeri. Saya suka merancan
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
 
-## Terus Belajar!
+## 🚀 Project Pilihan
+| Proyek | Deskripsi | Peran / Teknologi |
+|---|---|---|
+| **KawanTumbuh** | Pendamping terapi anak dengan disleksia, diskalkulia, dan disgrafia | UI Design, Software Testing, dan Flutter (tim) |
+| **EduPath** | Sistem pendukung keputusan untuk rekomendasi jurusan kuliah | Backend API: TypeScript, Express, Prisma, MySQL |
+| **Chatbot Keluhan Mahasiswa** | Klasifikasi keluhan mahasiswa berbahasa Indonesia | Flask, Naive Bayes, TF-IDF |
+
+## 🤝 Organisasi
+- Koordinator MEDKOMINFO HIMAPRODI TI 2026
+- Pengurus Divisi Programming (Web Development) di study club
+
+## 📫 Hubungi Saya
+[Instagram](inthria__) · [Email](mailto:intantri2006@gmail.com)
